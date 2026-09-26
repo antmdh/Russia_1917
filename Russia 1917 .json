@@ -5280,7 +5280,7 @@
       {
         "file": "calendrier_style_classique.png",
         "kind": "image",
-        "metadata": "",
+        "metadata": "{\"localFilePath\":\"calendrier_style_classique.png\",\"extension\":\".png\"}",
         "name": "calendrier_style_classique.png",
         "smoothed": true,
         "userAdded": false
@@ -15290,6 +15290,422 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "BOUKHARINE21",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde.png\"}",
+        "name": "style_avant_garde",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde2.png\"}",
+        "name": "style_avant_garde2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde3.png\"}",
+        "name": "style_avant_garde3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde4.png\"}",
+        "name": "style_avant_garde4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde5.png\"}",
+        "name": "style_avant_garde5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde6.png\"}",
+        "name": "style_avant_garde6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde7.png\"}",
+        "name": "style_avant_garde7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde8.png\"}",
+        "name": "style_avant_garde8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde9.png\"}",
+        "name": "style_avant_garde9",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde10.png\"}",
+        "name": "style_avant_garde10",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde11.png\"}",
+        "name": "style_avant_garde11",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde12.png\"}",
+        "name": "style_avant_garde12",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique9",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique10",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique11",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique12",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique13",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_classique14.png\"}",
+        "name": "style_classique14",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde13",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde14.png\"}",
+        "name": "style_avant_garde14",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde15.png\"}",
+        "name": "style_avant_garde15",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde16.png\"}",
+        "name": "style_avant_garde16",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde17.png\"}",
+        "name": "style_avant_garde17",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde18.png\"}",
+        "name": "style_avant_garde18",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde19.png\"}",
+        "name": "style_avant_garde19",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde20.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde20.png\"}",
+        "name": "style_avant_garde20",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde21.png\"}",
+        "name": "style_avant_garde21",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde22.png\"}",
+        "name": "style_avant_garde22",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde23.png\"}",
+        "name": "style_avant_garde23",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde24.png\"}",
+        "name": "style_avant_garde24",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_avant_garde25.png\"}",
+        "name": "style_avant_garde25",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique15",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique16",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique17",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique18",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique19",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique20.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique20",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique21",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique22",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique23",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique24",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique25",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_fixe.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_fixe",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee",
         "smoothed": true,
         "userAdded": false
       }
@@ -337309,7 +337725,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 1.528913289223356,
+        "zoomFactor": 0.9610368693714917,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -337343,7 +337759,7 @@
               "name": "UX0_retourmenu"
             },
             {
-              "name": "UX0_calendrier"
+              "name": "UX0_calendrier_arriere"
             },
             {
               "name": "UX0_calendrier_mil_siecle"
@@ -337443,6 +337859,9 @@
             },
             {
               "name": "UX0_INDICE_TXT_economieBBT"
+            },
+            {
+              "name": "UX0_calendrier_avant_montee_vertical"
             }
           ]
         },
@@ -339205,7 +339624,6 @@
           "value": 0
         },
         {
-          "folded": true,
           "name": "Changementdemois",
           "persistentUuid": "28d4e6c3-a621-402e-81c8-62c5f9fb279d",
           "type": "structure",
@@ -339285,6 +339703,12 @@
             {
               "name": "activationboutonaccesdebat",
               "persistentUuid": "019365df-4256-4011-bcbf-13f0120cb1ce",
+              "type": "boolean",
+              "value": false
+            },
+            {
+              "name": "animationcalendrier",
+              "persistentUuid": "7ad43341-5c61-4d06-a28a-2217884c8b19",
               "type": "boolean",
               "value": false
             },
@@ -359996,7 +360420,7 @@
           "height": 73,
           "keepRatio": true,
           "layer": "UX_PERMANENT_0_DECORS",
-          "name": "UX0_calendrier",
+          "name": "UX0_calendrier_arriere",
           "persistentUuid": "9f9fc156-a88f-4222-8f11-bb3690f95ec2",
           "width": 282,
           "x": 981,
@@ -360017,7 +360441,7 @@
           "width": 0,
           "x": 1142,
           "y": 27,
-          "zOrder": 160,
+          "zOrder": 161,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -360033,7 +360457,7 @@
           "width": 0,
           "x": 1210,
           "y": 28,
-          "zOrder": 160,
+          "zOrder": 161,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -360050,7 +360474,7 @@
           "width": 135,
           "x": 984,
           "y": 33,
-          "zOrder": 160,
+          "zOrder": 161,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -378388,6 +378812,22 @@
           "x": 928,
           "y": 636,
           "zOrder": 61,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 73,
+          "layer": "UX_PERMANENT_0_DECORS",
+          "name": "UX0_calendrier_avant_montee_vertical",
+          "persistentUuid": "f19cb2ca-4eda-4e8f-b437-68ce9212d7fa",
+          "width": 282,
+          "x": 981,
+          "y": 1,
+          "zOrder": 160,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -401164,7 +401604,7 @@
         {
           "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
-          "name": "UX0_calendrier",
+          "name": "UX0_calendrier_arriere",
           "persistentUuid": "2ead8b93-0b98-4d4b-97d8-9d0c771d842e",
           "type": "Sprite",
           "updateIfNotVisible": false,
@@ -401237,11 +401677,12 @@
               "directions": [
                 {
                   "looping": false,
+                  "metadata": "{\"pskl\":{}}",
                   "timeBetweenFrames": 0.08,
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "calendrier_style_classique2.png",
+                      "image": "style_classique2",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -401291,7 +401732,20 @@
           "type": "TextObject::Text",
           "underlined": false,
           "variables": [],
-          "effects": [],
+          "effects": [
+            {
+              "effectType": "Outline",
+              "name": "contour_blanc",
+              "doubleParameters": {
+                "padding": 0,
+                "thickness": 2
+              },
+              "stringParameters": {
+                "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            }
+          ],
           "behaviors": [],
           "string": "19",
           "font": "3c044e6b9e82a6725e40c74eda3bd2afaf9a37052629dc897dd34d97822c36bd_Tangerine-Regular.ttf",
@@ -401335,7 +401789,20 @@
           "type": "TextObject::Text",
           "underlined": false,
           "variables": [],
-          "effects": [],
+          "effects": [
+            {
+              "effectType": "Outline",
+              "name": "contour_blanc",
+              "doubleParameters": {
+                "padding": 0,
+                "thickness": 2
+              },
+              "stringParameters": {
+                "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            }
+          ],
           "behaviors": [],
           "string": "19",
           "font": "3c044e6b9e82a6725e40c74eda3bd2afaf9a37052629dc897dd34d97822c36bd_Tangerine-Regular.ttf",
@@ -401379,7 +401846,20 @@
           "type": "TextObject::Text",
           "underlined": false,
           "variables": [],
-          "effects": [],
+          "effects": [
+            {
+              "effectType": "Outline",
+              "name": "contour_blanc",
+              "doubleParameters": {
+                "padding": 0,
+                "thickness": 2
+              },
+              "stringParameters": {
+                "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            }
+          ],
           "behaviors": [],
           "string": "septembre",
           "font": "3c044e6b9e82a6725e40c74eda3bd2afaf9a37052629dc897dd34d97822c36bd_Tangerine-Regular.ttf",
@@ -440700,6 +441180,1834 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "UX0_calendrier_avant_montee_vertical",
+          "persistentUuid": "16d43e5e-e8b2-454b-bdfa-44f929cf1cbe",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Anchor",
+              "type": "AnchorBehavior::AnchorBehavior",
+              "bottomEdgeAnchor": 0,
+              "leftEdgeAnchor": 1,
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 0,
+              "topEdgeAnchor": 1,
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
+          "animations": [
+            {
+              "name": "style_avant_garde_Animee",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 5,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde_Animee",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde15",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde16",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde17",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde18",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde25",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde19",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde21",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde20",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde22",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde23",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde24",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "style_classique_Animee",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 5,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique14",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique15",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique16",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique17",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique18",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique19",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique20",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique21",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique22",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique23",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique24",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique25",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "UX0_calendrier_avant_montee_horizontal",
+          "persistentUuid": "cae0b6a5-e47c-423a-9e4f-eefd9ca0fb8a",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Anchor",
+              "type": "AnchorBehavior::AnchorBehavior",
+              "bottomEdgeAnchor": 0,
+              "leftEdgeAnchor": 1,
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 0,
+              "topEdgeAnchor": 1,
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
+          "animations": [
+            {
+              "name": "style_avant_garde",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 5,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde2",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde3",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde4",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde5",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde6",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde7",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde8",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde9",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde10",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde11",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_avant_garde12",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "style_classique",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 5,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique3",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique4",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique5",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique6",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique7",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique8",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique9",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique10",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique11",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique12",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique13",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "style_classique14",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 133
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -441565,7 +443873,13 @@
                 "objectName": "UX0_calendrier_mois"
               },
               {
-                "objectName": "UX0_calendrier"
+                "objectName": "UX0_calendrier_arriere"
+              },
+              {
+                "objectName": "UX0_calendrier_avant_montee_vertical"
+              },
+              {
+                "objectName": "UX0_calendrier_avant_montee_horizontal"
               },
               {
                 "objectName": "UX0_notification_titre"
@@ -442453,7 +444767,6 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
-              "folded": true,
               "name": "0. CHEATCODE",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -442634,7 +444947,7 @@
                           },
                           "parameters": [
                             "MODE_ZOOM_AVEC_BOUTON",
-                            "False",
+                            "True",
                             "\"EN\""
                           ]
                         },
@@ -464479,6 +466792,28 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::Once"
+                                  },
+                                  "parameters": []
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "AnimatableCapability::AnimatableBehavior::PauseAnimation"
+                                  },
+                                  "parameters": [
+                                    "UX0_calendrier_avant_montee_vertical",
+                                    "Animation"
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -464694,6 +467029,28 @@
                             }
                           ],
                           "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::Once"
+                                  },
+                                  "parameters": []
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "AnimatableCapability::AnimatableBehavior::PlayAnimation"
+                                  },
+                                  "parameters": [
+                                    "UX0_calendrier_avant_montee_vertical",
+                                    "Animation"
+                                  ]
+                                }
+                              ]
+                            },
                             {
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
@@ -468358,7 +470715,6 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
-              "folded": true,
               "name": "4. DEPLACEMENT ENTRE MENU",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -541821,7 +544177,6 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
-              "folded": true,
               "name": "12. IA strategique unique des blancs et apparitions des troupes",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -541874,7 +544229,6 @@
                     },
                     {
                       "disabled": true,
-                      "folded": true,
                       "type": "BuiltinCommonInstructions::Standard",
                       "conditions": [
                         {
@@ -547605,7 +549959,6 @@
                       "comment": "code de codex 12.09.26"
                     },
                     {
-                      "folded": true,
                       "type": "BuiltinCommonInstructions::Standard",
                       "conditions": [
                         {
@@ -547944,7 +550297,6 @@
                           "comment": "Processus 1.3 Lancement du processus qui parcours le tableau du compportement IA soit au debut du mois soit lorsqu'on clique sur une politique "
                         },
                         {
-                          "folded": true,
                           "type": "BuiltinCommonInstructions::Standard",
                           "conditions": [],
                           "actions": [],
@@ -548203,7 +550555,6 @@
                               ]
                             },
                             {
-                              "folded": true,
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
                                 {
@@ -552632,7 +554983,6 @@
                     },
                     {
                       "disabled": true,
-                      "folded": true,
                       "type": "BuiltinCommonInstructions::Standard",
                       "conditions": [
                         {
@@ -637194,6 +639544,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -638176,6 +640527,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -638433,6 +640785,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [],
                   "actions": [
@@ -638618,7 +640971,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "UX0_calendrier",
+                        "UX0_calendrier_arriere",
                         "Animation",
                         "=",
                         "\"style_classique\""
@@ -638742,6 +641095,78 @@
                         "UX0_calendrier_mois",
                         "=",
                         "55"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_mois",
+                        "Effect",
+                        "\"contour_blanc\"",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_mil_siecle",
+                        "Effect",
+                        "\"contour_blanc\"",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_decenie_annee",
+                        "Effect",
+                        "\"contour_blanc\"",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_avant_montee_vertical",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_mois",
+                        "=",
+                        "161"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_mil_siecle",
+                        "=",
+                        "161"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_decenie_annee",
+                        "=",
+                        "161"
                       ]
                     }
                   ],
@@ -638907,6 +641332,165 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": []
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "Changementdemois.animationcalendrier",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Delete"
+                          },
+                          "parameters": [
+                            "UX0_calendrier_avant_montee_vertical",
+                            ""
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetBooleanVariable"
+                          },
+                          "parameters": [
+                            "Changementdemois.animationcalendrier",
+                            "False",
+                            ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "Create"
+                          },
+                          "parameters": [
+                            "",
+                            "UX0_calendrier_avant_montee_vertical",
+                            "UX0_calendrier_arriere.X()",
+                            "UX0_calendrier_arriere.Y()",
+                            ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ResizableCapability::ResizableBehavior::SetSize"
+                          },
+                          "parameters": [
+                            "UX0_calendrier_avant_montee_vertical",
+                            "Resizable",
+                            "UX0_calendrier_arriere.Width()",
+                            "UX0_calendrier_arriere.Height()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ChangeLayer"
+                          },
+                          "parameters": [
+                            "UX0_calendrier_avant_montee_vertical",
+                            "\"UX_Permanent\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetZOrder"
+                          },
+                          "parameters": [
+                            "UX0_calendrier_avant_montee_vertical",
+                            "=",
+                            "160"
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "STYLE",
+                                "=",
+                                "\"CLASSIQUE\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                              },
+                              "parameters": [
+                                "UX0_calendrier_avant_montee_vertical",
+                                "Animation",
+                                "=",
+                                "\"style_classique_Animee\""
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "STYLE",
+                                "=",
+                                "\"AVANTGARDE\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                              },
+                              "parameters": [
+                                "UX0_calendrier_avant_montee_vertical",
+                                "Animation",
+                                "=",
+                                "\"style_avant_garde_Animee\""
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -638938,7 +641522,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "UX0_calendrier",
+                        "UX0_calendrier_arriere",
                         "Animation",
                         "=",
                         "\"style_avant_garde\""
@@ -639063,11 +641647,49 @@
                         "=",
                         "33"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_avant_montee_vertical",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_mois",
+                        "=",
+                        "161"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_mil_siecle",
+                        "=",
+                        "161"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "UX0_calendrier_decenie_annee",
+                        "=",
+                        "161"
+                      ]
                     }
                   ]
                 },
                 {
-                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [],
                   "actions": [
@@ -644838,6 +647460,16 @@
                           },
                           "parameters": [
                             "Changementdemois.graphique_FPS",
+                            "True",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetBooleanVariable"
+                          },
+                          "parameters": [
+                            "Changementdemois.animationcalendrier",
                             "True",
                             "1"
                           ]
@@ -696024,7 +698656,6 @@
                               "comment": "DATA BASE_CONTENU petite phrase effet resume mise enpage"
                             },
                             {
-                              "folded": true,
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [],
                               "actions": [],
@@ -696633,7 +699264,6 @@
                                   ]
                                 },
                                 {
-                                  "folded": true,
                                   "type": "BuiltinCommonInstructions::Standard",
                                   "conditions": [
                                     {

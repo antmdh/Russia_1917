@@ -1,3 +1,5 @@
+bug je n'arrive pas avoir l'evolutin du timer, pas ok
+
 bug : quand je reste trop longtemps sur "lancer la partie après avoir accepté la revolution, je retourne au menu(a mon avis la pause ne s'est pas arreté)e
 
 bug rajouter nom du pays russie
