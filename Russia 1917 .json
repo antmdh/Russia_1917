@@ -15688,7 +15688,7 @@
       {
         "file": "assets/style_classique25.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/style_classique25.png\"}",
         "name": "style_classique25",
         "smoothed": true,
         "userAdded": false
@@ -15706,6 +15706,774 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "style_avant_garde_Animee",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee9",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee10",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee11",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee12",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee13",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee14",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee15",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee16",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee17",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee18",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee19",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee20.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee20",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee21",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee22",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee23",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee24",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee25",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee26.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee26",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee27.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee27",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee28.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee28",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee29.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee29",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee30.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee30",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee31.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee31",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee32.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee32",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee33.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee33",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee34.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee34",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee35.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee35",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee36.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee36",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee37.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee37",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee38.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee38",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee39.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee39",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee40.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee40",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee41.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee41",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee42.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee42",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee43.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee43",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee44.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee44",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee45.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee45",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee46.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee46",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_avant_garde_Animee47.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_avant_garde_Animee47",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee9",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee10",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee11",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee12",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee13",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee14",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee15",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee16",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee17",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee18",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee19",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee20.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee20",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee21",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee22",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee23",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee24",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee25",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee26.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee26",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee27.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee27",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee28.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee28",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee29.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee29",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee30.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee30",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee31.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee31",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee32.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee32",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee33.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee33",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee34.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee34",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee35.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee35",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee36.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee36",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee37.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee37",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee38.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee38",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee39.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee39",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee40.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee40",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee41.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee41",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee42.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee42",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee43.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee43",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee44.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee44",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee45.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee45",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee46.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee46",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee47.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee47",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee48.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee48",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee49.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee49",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/style_classique_Animee50.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "style_classique_Animee50",
         "smoothed": true,
         "userAdded": false
       }
@@ -379843,6 +380611,7 @@
             },
             {
               "name": "COMBAT_DEJA_FAIT_CE_CYCLE",
+              "persistentUuid": "fac9c467-3143-44fb-bd8c-ea83c382571a",
               "type": "boolean",
               "value": false
             }
@@ -441210,11 +441979,11 @@
                 {
                   "looping": false,
                   "metadata": "{\"pskl\":{}}",
-                  "timeBetweenFrames": 5,
+                  "timeBetweenFrames": 1.3,
                   "sprites": [
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde_Animee",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee2",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441249,8 +442018,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde15",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee3",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441285,8 +442054,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde16",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee4",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441321,8 +442090,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde17",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee5",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441357,8 +442126,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde18",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee6",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441393,8 +442162,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde25",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee7",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441429,8 +442198,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde19",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee8",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441465,8 +442234,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde21",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee9",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441501,8 +442270,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde20",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee10",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441537,8 +442306,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde22",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee11",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441573,8 +442342,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde23",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee12",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441609,8 +442378,1232 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_avant_garde24",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee13",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee14",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee15",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee16",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee17",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee18",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee19",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee20",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee21",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee22",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee23",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee24",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee25",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee26",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee27",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee28",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee29",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee30",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee31",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee32",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee33",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee34",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee35",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee36",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee37",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee38",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee39",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee40",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee41",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee42",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee43",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee44",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee45",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee46",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_avant_garde_Animee47",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441655,11 +443648,11 @@
                 {
                   "looping": false,
                   "metadata": "{\"pskl\":{}}",
-                  "timeBetweenFrames": 5,
+                  "timeBetweenFrames": 1.7,
                   "sprites": [
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique14",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441694,8 +443687,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique15",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee2",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441730,8 +443723,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique16",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee3",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441766,8 +443759,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique17",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee4",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441802,8 +443795,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique18",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee5",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441838,8 +443831,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique19",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee6",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441874,8 +443867,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique20",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee7",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441910,8 +443903,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique21",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee8",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441946,8 +443939,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique22",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee9",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -441982,8 +443975,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique23",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee10",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -442018,8 +444011,8 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "style_classique24",
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee11",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -442054,7 +444047,1411 @@
                       ]
                     },
                     {
-                      "hasCustomCollisionMask": true,
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee12",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee13",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee14",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee15",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee16",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee17",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee18",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee19",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee20",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee21",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee22",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee23",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee24",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee25",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee26",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee27",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee28",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee29",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee30",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee31",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee32",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee33",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee34",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee35",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee36",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee37",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee38",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee39",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee40",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee41",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee42",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee43",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee44",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee45",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee46",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee47",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee48",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee49",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "style_classique_Animee50",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 3
+                          },
+                          {
+                            "x": 446,
+                            "y": 141
+                          },
+                          {
+                            "x": 0,
+                            "y": 141
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
                       "image": "style_classique25",
                       "points": [],
                       "originPoint": {
