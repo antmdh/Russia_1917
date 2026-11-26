@@ -1,7 +1,7 @@
 {
   "firstLayout": "A_start",
   "gdVersion": {
-    "build": 282,
+    "build": 284,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -16476,6 +16476,14 @@
         "name": "style_classique_Animee50",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "lenine_arrival_moscou_1917.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lenine_arrival_moscou_1917.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -16886,6 +16894,7 @@
       "mangledName": "A_95start",
       "name": "A_start",
       "r": 247,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -19958,6 +19967,7 @@
       "mangledName": "A_95MENU_95V1",
       "name": "A_MENU_V1",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -19974,7 +19984,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.4633111824514024,
+        "zoomFactor": 0.11894533708001229,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -33689,6 +33699,7 @@
       "mangledName": "Carte_95strat_95V9",
       "name": "Carte_strat_V9",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -33705,7 +33716,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 1.2121641972175456,
+        "zoomFactor": 0.09748304263252533,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -338477,6 +338488,7 @@
       "mangledName": "Carte_95strat_95V9_95DEMO",
       "name": "Carte_strat_V9_DEMO",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -338493,7 +338505,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.9610368693714917,
+        "zoomFactor": 0.23089183385225365,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -435121,6 +435133,54 @@
           "behaviors": [],
           "animations": [
             {
+              "name": "leninearrive",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "lenine_arrival_moscou_1917.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 902,
+                            "y": 0
+                          },
+                          {
+                            "x": 902,
+                            "y": 580
+                          },
+                          {
+                            "x": 0,
+                            "y": 580
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "name": "peinutre",
               "useMultipleDirections": false,
               "directions": [
@@ -435150,16 +435210,16 @@
                             "y": 0
                           },
                           {
-                            "x": 1260,
+                            "x": 902,
                             "y": 0
                           },
                           {
-                            "x": 1260,
-                            "y": 826
+                            "x": 902,
+                            "y": 580
                           },
                           {
                             "x": 0,
-                            "y": 826
+                            "y": 580
                           }
                         ]
                       ]
@@ -435198,16 +435258,16 @@
                             "y": 0
                           },
                           {
-                            "x": 1260,
+                            "x": 902,
                             "y": 0
                           },
                           {
-                            "x": 1260,
-                            "y": 826
+                            "x": 902,
+                            "y": 580
                           },
                           {
                             "x": 0,
-                            "y": 826
+                            "y": 580
                           }
                         ]
                       ]
@@ -459624,6 +459684,8 @@
                               ]
                             },
                             {
+                              "disabled": true,
+                              "folded": true,
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
                                 {
@@ -459980,6 +460042,374 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "pagemenuacceuil",
+                                    "=",
+                                    "3.5"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "CenterCameraOnObject"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "MessageAcceuil3_Arriere_fond",
+                                    "",
+                                    "",
+                                    ""
+                                  ]
+                                }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "MODE_LANGUE",
+                                        "=",
+                                        "\"FR\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "BBText::SetBBText"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_banner",
+                                        "=",
+                                        "\"[size=25][b]Prolétaires de tous les pays, unissez-vous ![/b] [/size] \""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_Texte",
+                                        "Text",
+                                        "=",
+                                        "\"Lénine revenant à Petrograd en 1917\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PanelSpriteButton::PanelSpriteButton::SetLabelTextOp"
+                                      },
+                                      "parameters": [
+                                        "Bouton_participeralareunion",
+                                        "=",
+                                        "\"PARTICIPER AU COMITÉ CENTRAL\"",
+                                        ""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "MODE_LANGUE",
+                                        "=",
+                                        "\"ES\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "BBText::SetBBText"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_banner",
+                                        "=",
+                                        "\"[size=25][b]¡Proletarios de todos los países, uníos![/b] [/size] \""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_Texte",
+                                        "Text",
+                                        "=",
+                                        "\"Lenin regresando a Petrogrado en 1917\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PanelSpriteButton::PanelSpriteButton::SetLabelTextOp"
+                                      },
+                                      "parameters": [
+                                        "Bouton_participeralareunion",
+                                        "=",
+                                        "\"PARTICIPAR EN EL COMITÉ CENTRAL\"",
+                                        ""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "MODE_LANGUE",
+                                        "=",
+                                        "\"EN\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "BBText::SetBBText"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_banner",
+                                        "=",
+                                        "\"[size=25][b]Workers of the world, unite![/b] [/size] \""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_Texte",
+                                        "Text",
+                                        "=",
+                                        "\"Lenin returning to Petrograd in 1917\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PanelSpriteButton::PanelSpriteButton::SetLabelTextOp"
+                                      },
+                                      "parameters": [
+                                        "Bouton_participeralareunion",
+                                        "=",
+                                        "\"ATTEND THE CENTRAL COMMITTEE\"",
+                                        ""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "MODE_LANGUE",
+                                        "=",
+                                        "\"IT\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "BBText::SetBBText"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_banner",
+                                        "=",
+                                        "\"[size=25][b]Proletari di tutti i paesi, unitevi![/b] [/size] \""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_Texte",
+                                        "Text",
+                                        "=",
+                                        "\"Lenin torna a Pietrogrado nel 1917\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PanelSpriteButton::PanelSpriteButton::SetLabelTextOp"
+                                      },
+                                      "parameters": [
+                                        "Bouton_participeralareunion",
+                                        "=",
+                                        "\"PARTECIPARE AL COMITATO CENTRALE\"",
+                                        ""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "MODE_LANGUE",
+                                        "=",
+                                        "\"NL\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "BBText::SetBBText"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_banner",
+                                        "=",
+                                        "\"[size=25][b]Proletariërs aller landen, verenigt u![/b] [/size] \""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_Texte",
+                                        "Text",
+                                        "=",
+                                        "\"Lenin keert in 1917 terug naar Petrograd\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PanelSpriteButton::PanelSpriteButton::SetLabelTextOp"
+                                      },
+                                      "parameters": [
+                                        "Bouton_participeralareunion",
+                                        "=",
+                                        "\"DEELNEMEN AAN HET CENTRAAL COMITÉ\"",
+                                        ""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "MODE_LANGUE",
+                                        "=",
+                                        "\"DE\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "BBText::SetBBText"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_banner",
+                                        "=",
+                                        "\"[size=25][b]Proletarier aller Länder, vereinigt euch![/b] [/size] \""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "MessageAcceuil3_Texte",
+                                        "Text",
+                                        "=",
+                                        "\"Lenin kehrt 1917 nach Petrograd zurück\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PanelSpriteButton::PanelSpriteButton::SetLabelTextOp"
+                                      },
+                                      "parameters": [
+                                        "Bouton_participeralareunion",
+                                        "=",
+                                        "\"AM ZENTRALKOMITEE TEILNEHMEN\"",
+                                        ""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "PanelSpriteButton::PanelSpriteButton::IsClicked"
+                                      },
+                                      "parameters": [
+                                        "Bouton_participeralareunion",
+                                        "ButtonFSM"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "pagemenuacceuil",
+                                        "=",
+                                        "4"
+                                      ]
+                                    }
+                                  ],
+                                  "events": [
+                                    {
+                                      "type": "BuiltinCommonInstructions::Standard",
+                                      "conditions": [],
+                                      "actions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [],
+                              "actions": []
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [],
+                              "actions": []
                             },
                             {
                               "type": "BuiltinCommonInstructions::Comment",
@@ -786114,6 +786544,7 @@
       "mangledName": "test_95zonedecombatunique_95grand",
       "name": "test_zonedecombatunique_grand",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1032048,6 +1032479,7 @@
       "mangledName": "test_95zonedecombatunique_95petit2",
       "name": "test_zonedecombatunique_petit2",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1279226,6 +1279658,7 @@
       "mangledName": "X_95Carte_95strat_95V1_95recherchebug",
       "name": "X_Carte_strat_V1_recherchebug",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1396644,6 +1397077,7 @@
       "mangledName": "X_95recherche_95Process_95programme_95etape_95test",
       "name": "X_recherche_Process_programme_etape_test",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1467660,6 +1468094,7 @@
       "mangledName": "X_95decompteprogramme",
       "name": "X_decompteprogramme",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1467741,6 +1468176,7 @@
       "mangledName": "X_95Recherche_95TRAIN",
       "name": "X_Recherche_TRAIN",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1472336,6 +1472772,7 @@
       "mangledName": "X_95rechercheraycast",
       "name": "X_rechercheraycast",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1476523,6 +1476960,7 @@
       "mangledName": "minijeuBakou",
       "name": "minijeuBakou",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1500963,6 +1501401,7 @@
       "mangledName": "X_95Recherchefingerpad",
       "name": "X_Recherchefingerpad",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1501694,6 +1502133,7 @@
       "mangledName": "X_95recherche_95possession_95ville",
       "name": "X_recherche_possession_ville",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1504640,6 +1505080,7 @@
       "mangledName": "X_95test_32musique",
       "name": "X_test musique",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1504873,6 +1505314,7 @@
       "mangledName": "X_95test_32combat_32entre_32blanc",
       "name": "X_test combat entre blanc",
       "r": 209,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1506702,6 +1507144,7 @@
       "mangledName": "test_95new_95UI",
       "name": "test_new_UI",
       "r": 247,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1507621,6 +1508064,7 @@
       "mangledName": "recherche_95IA_95GOAP",
       "name": "recherche_IA_GOAP",
       "r": 247,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1513816,6 +1514260,7 @@
       "mangledName": "testjeudemath",
       "name": "testjeudemath",
       "r": 247,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1514358,6 +1514803,7 @@
       "mangledName": "testcollissionvaleur",
       "name": "testcollissionvaleur",
       "r": 247,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1518445,6 +1518891,7 @@
       "mangledName": "Sc_232ne_32sans_32titre",
       "name": "Scène sans titre",
       "r": 247,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1786179,6 +1786626,7 @@
       "mangledName": "testanimation",
       "name": "testanimation",
       "r": 247,
+      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -1871903,7 +1872351,6 @@
               "type": "Boolean",
               "label": "Rotate object",
               "group": "Movement",
-              "quickCustomizationVisibility": "hidden",
               "name": "ShouldRotate"
             },
             {
@@ -1871912,7 +1872359,6 @@
               "unit": "Pixel",
               "label": "Cohesion sight radius",
               "group": "Sight",
-              "quickCustomizationVisibility": "hidden",
               "name": "CohesionRadius"
             },
             {
@@ -1871921,7 +1872367,6 @@
               "unit": "Pixel",
               "label": "Alignement sight radius",
               "group": "Sight",
-              "quickCustomizationVisibility": "hidden",
               "name": "AlignmentRadius"
             },
             {
@@ -1871930,7 +1872375,6 @@
               "unit": "Pixel",
               "label": "Separation sight radius",
               "group": "Sight",
-              "quickCustomizationVisibility": "hidden",
               "name": "SeparationRadius"
             },
             {
@@ -1871939,7 +1872383,6 @@
               "unit": "Dimensionless",
               "label": "Cohesion decision weight",
               "group": "Decision",
-              "quickCustomizationVisibility": "hidden",
               "name": "CohesionWeight"
             },
             {
@@ -1871948,7 +1872391,6 @@
               "unit": "Dimensionless",
               "label": "Alignment decision weight",
               "group": "Decision",
-              "quickCustomizationVisibility": "hidden",
               "name": "AlignmentWeight"
             },
             {
@@ -1871957,7 +1872399,6 @@
               "unit": "Dimensionless",
               "label": "Separation decision weight",
               "group": "Decision",
-              "quickCustomizationVisibility": "hidden",
               "name": "SeparationWeight"
             },
             {
@@ -1871966,7 +1872407,6 @@
               "unit": "Dimensionless",
               "label": "Collision layer",
               "advanced": true,
-              "quickCustomizationVisibility": "hidden",
               "name": "CollisionLayer"
             }
           ],
