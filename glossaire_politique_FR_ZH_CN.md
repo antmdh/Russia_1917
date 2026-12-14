@@ -701,3 +701,27 @@ Fichiers consultés : `Fiche_info/fiche_info_blancs_rempli_FR.json`, `Fiche_info
 
 - [Œuvres de Mao Zedong en chinois](https://www.marxists.org/chinese/maozedong/)
 - [Œuvres de Lénine en chinois](https://www.marxists.org/chinese/lenin/)
+
+## Compléments — débat sur l'insurrection d'Octobre 1917
+
+| Français | Chinois simplifié |
+| --- | --- |
+| Commune de Paris | 巴黎公社 |
+| Prise du pouvoir d'État | 夺取国家政权 |
+| Déclencher une insurrection | 发动起义 |
+| L'insurrection est un art | 起义是一门艺术 |
+| Transfert du pouvoir | 政权移交 |
+| Premier ministre | 政府总理 |
+| Junkers (élèves-officiers russes) | 军校学员 |
+| Marin militaire | 水兵 |
+| Affaire Kornilov / rébellion de Kornilov | 科尔尼洛夫叛乱 |
+| Légitimité démocratique | 民主合法性 |
+| Unité du prolétariat | 无产阶级的团结 |
+| Répression sanglante | 血腥镇压 |
+| Carte stratégique | 战略地图 |
+| Saisir l'initiative | 掌握主动权 |
+| Perdre l'initiative | 丧失主动权 |
+| Pain, terre et paix | 面包、土地与和平 |
+| Société socialiste | 社会主义社会 |
+| Prendre le contrôle (militaire) | 取得指挥权 |
+| Vladimir Ilitch | 弗拉基米尔·伊里奇 |
