@@ -725,3 +725,15 @@ Fichiers consultés : `Fiche_info/fiche_info_blancs_rempli_FR.json`, `Fiche_info
 | Société socialiste | 社会主义社会 |
 | Prendre le contrôle (militaire) | 取得指挥权 |
 | Vladimir Ilitch | 弗拉基米尔·伊里奇 |
+
+## Compléments — carte de la situation militaire
+
+| Français | Chinois simplifié |
+| --- | --- |
+| Situation en Russie | 俄国局势 |
+| Occupation des villes | 城市占领情况 |
+| Présence des troupes (carte) | 部队分布 |
+| Villes bolcheviques | 布尔什维克控制的城市 |
+| Villes blanches | 白军控制的城市 |
+| Armées bolcheviques | 布尔什维克军队 |
+| Armées blanches | 白军 |
